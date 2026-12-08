@@ -4,8 +4,6 @@
 
 </div>
 
-# Ghulam Muhayyu Din
-
 ### Computer Science Student Researcher | AI & Machine Learning | Digital Twins | Intelligent Systems
 
 **Undergraduate Research Assistant at Beijing Institute of Technology, China**
