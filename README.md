@@ -1,9 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=200&section=header&text=Ghulam%20Muhayyu%20Din&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
-
 </div>
-
 ### Computer Science Student Researcher | AI & Machine Learning | Digital Twins | Intelligent Systems
 
 **Undergraduate Research Assistant at Beijing Institute of Technology, China**
